@@ -10,6 +10,7 @@
     hrl_mx           = list("hrl_mx", NULL),
     pua_mx           = list("pua_mx", NULL),
     ua_mx            = list("ua_mx", NULL),
+    iter_2010_loc    = list("iter_2010_loc", NULL),
     iter_2020_loc    = list("iter_2020_loc", NULL),
     AGEB_inegi_2019_a = list("AGEB_inegi_2019", 1:16),
     AGEB_inegi_2019_b = list("AGEB_inegi_2019", 17:32),
@@ -43,7 +44,7 @@
     def <- .legacy[[name]]
     x <- rgeomex_load(def[[1]], def[[2]])
     if (name == "blocks_ine20_mx_centroid") x <- sf::st_drop_geometry(x)
-    if (name == "iter_2020_loc") class(x) <- c("tbl_df", "tbl", "data.frame")
+    if (name %in% c("iter_2010_loc", "iter_2020_loc")) class(x) <- c("tbl_df", "tbl", "data.frame")
     x
 }
 
@@ -58,13 +59,13 @@
     }
 }
 
-#' @rawNamespace export(AGEE_inegi19_mx, AGEM_inegi19_mx, AGEM_inegi25_mx, loc_inegi19_mx, hrl_mx, pua_mx, ua_mx, iter_2020_loc, AGEB_inegi_2019_a, AGEB_inegi_2019_b, blocks_ine20_mx_a, blocks_ine20_mx_b, blocks_ine20_mx_c, blocks_ine20_mx_d, blocks_ine20_mx_e, blocks_ine20_mx_centroid, sectores_ine20_mx_a, sectores_ine20_mx_b, sectores_ine20_mx_c)
+#' @rawNamespace export(AGEE_inegi19_mx, AGEM_inegi19_mx, AGEM_inegi25_mx, loc_inegi19_mx, hrl_mx, pua_mx, ua_mx, iter_2010_loc, iter_2020_loc, AGEB_inegi_2019_a, AGEB_inegi_2019_b, blocks_ine20_mx_a, blocks_ine20_mx_b, blocks_ine20_mx_c, blocks_ine20_mx_d, blocks_ine20_mx_e, blocks_ine20_mx_centroid, sectores_ine20_mx_a, sectores_ine20_mx_b, sectores_ine20_mx_c)
 NULL
 
 # placeholders so that the names exist when the namespace is exported; they
 # are replaced by active bindings in .onLoad()
 AGEE_inegi19_mx <- AGEM_inegi19_mx <- AGEM_inegi25_mx <- loc_inegi19_mx <-
-    hrl_mx <- pua_mx <- ua_mx <- iter_2020_loc <- AGEB_inegi_2019_a <-
+    hrl_mx <- pua_mx <- ua_mx <- iter_2010_loc <- iter_2020_loc <- AGEB_inegi_2019_a <-
     AGEB_inegi_2019_b <- blocks_ine20_mx_a <- blocks_ine20_mx_b <-
     blocks_ine20_mx_c <- blocks_ine20_mx_d <- blocks_ine20_mx_e <-
     blocks_ine20_mx_centroid <- sectores_ine20_mx_a <- sectores_ine20_mx_b <-

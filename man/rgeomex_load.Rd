@@ -17,7 +17,7 @@ accepted). It is required for the datasets split by state
 state(s).}
 }
 \value{
-a sf object (a data.frame for \code{"iter_2020_loc"}).
+a sf object (a data.frame for \code{"iter_2010_loc"} and \code{"iter_2020_loc"}).
 }
 \description{
 Reads a dataset of rgeomex. The file is downloaded the first time it is

@@ -14,7 +14,7 @@ test_that("the registry has every file of every dataset", {
 
 test_that("the dataset table and the errors are right", {
   d <- rgeomex_datasets()
-  expect_equal(nrow(d), 12)
+  expect_equal(nrow(d), 13)
   expect_error(rgeomex_load("blocks_ine20_mx"), "split by state")
   expect_error(rgeomex_load("unknown"), "unknown dataset")
 })

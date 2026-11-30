@@ -54,6 +54,7 @@ names of the previous versions still work (for example
 | `blocks_ine20_mx_centroid` | centroids of the blocks (by state) | INE 2020 |
 | `sectores_ine20_mx` | electoral sections (by state) | INE 2020 |
 | `hrl_mx`, `pua_mx`, `ua_mx` | other urban boundaries | INEGI |
+| `iter_2010_loc` | population of the localities (table) | INEGI 2010 |
 | `iter_2020_loc` | population of the localities (table) | INEGI 2020 |
 
 ## Example

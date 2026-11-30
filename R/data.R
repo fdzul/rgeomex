@@ -361,6 +361,39 @@ NULL
 #' @usage sectores_ine20_mx_c
 #' @keywords datasets
 NULL
+#' Iter 2010
+#'
+#' Localities of the Census of Population and Housing 2010 of INEGI (ITER
+#' 2010): keys, names, coordinates, altitude and total population. It has the
+#' same columns as [iter_2020_loc], so both censuses can be joined by
+#' `entidad`, `mun` and `loc`.
+#' @format A data frame with 192,247 rows (localities) and 10 variables:
+#' \describe{
+#'   \item{entidad}{key of the state (2 digits).}
+#'   \item{nom_ent}{name of the state.}
+#'   \item{mun}{key of the municipality (3 digits).}
+#'   \item{nom_mun}{name of the municipality.}
+#'   \item{nom_loc}{name of the locality.}
+#'   \item{loc}{key of the locality (4 digits); `paste0(entidad, mun, loc)`
+#'     is the 9-digit CVEGEO.}
+#'   \item{longitud, latitud}{coordinates of the locality, decimal degrees
+#'     (WGS84), converted from the degrees, minutes and seconds of ITER.}
+#'   \item{altitud}{altitude (metres).}
+#'   \item{pobtot}{total population (the sum is 112,336,538, the population
+#'     of Mexico in 2010).}
+#' }
+#' @source \url{https://www.inegi.org.mx/programas/ccpv/2010/#datos_abiertos}
+#' @details The rows of totals (`loc` 0000, 9998 and 9999) are not included.
+#' @note Downloaded from the GeoParquet release of rgeomex-py the first time it is used; see [rgeomex_load()].
+#' @examples
+#' \donttest{
+#' iter_mor <- rgeomex_load("iter_2010_loc", cve_edo = "17")
+#' }
+#' @name iter_2010_loc
+#' @docType data
+#' @usage iter_2010_loc
+#' @keywords datasets
+NULL
 #' Iter 2020
 #'
 #' A spatial dataset containing of the National Institute of Geography and Statistics INEGI ITER 2020

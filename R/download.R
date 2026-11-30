@@ -13,7 +13,8 @@
                "sectores_ine20_mx")
 # whole datasets
 .whole <- c("AGEE_inegi19_mx", "AGEM_inegi19_mx", "AGEM_inegi25_mx",
-            "loc_inegi19_mx", "hrl_mx", "pua_mx", "ua_mx", "iter_2020_loc")
+            "loc_inegi19_mx", "hrl_mx", "pua_mx", "ua_mx", "iter_2010_loc",
+            "iter_2020_loc")
 
 # datasets already read in this session
 .mem <- new.env(parent = emptyenv())
@@ -155,7 +156,7 @@ rgeomex_clear_cache <- function() {
 rgeomex_datasets <- function() {
     data.frame(dataset = c(.whole, .by_state),
                by_state = c(rep(FALSE, length(.whole)), rep(TRUE, length(.by_state))),
-               geometry = c(.whole, .by_state) != "iter_2020_loc")
+               geometry = !c(.whole, .by_state) %in% c("iter_2010_loc", "iter_2020_loc"))
 }
 
 #' Load a dataset
@@ -171,7 +172,7 @@ rgeomex_datasets <- function() {
 #'   `"sectores_ine20_mx"`); for the other datasets it filters the rows of the
 #'   state(s).
 #'
-#' @return a sf object (a data.frame for `"iter_2020_loc"`).
+#' @return a sf object (a data.frame for `"iter_2010_loc"` and `"iter_2020_loc"`).
 #' @export
 #' @author Felipe Antonio Dzul Manzanilla \email{felipe.dzul.m@gmail.com}.
 #' @examples

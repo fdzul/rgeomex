@@ -1,3 +1,8 @@
+# rgeomex (development version)
+
+* New dataset `iter_2010_loc`: the localities of the ITER 2010 (INEGI) with the
+  same columns as `iter_2020_loc` (coordinates in decimal degrees).
+
 # rgeomex 0.2.0
 
 * The datasets are no longer shipped in the package (they made it more than 500 MB, too large for R-universe). They are the GeoParquet files of the release `data-v1` of [rgeomex-py](https://github.com/fdzul/rgeomex-py), downloaded the first time they are used, verified with SHA-256 and kept in a local cache.
