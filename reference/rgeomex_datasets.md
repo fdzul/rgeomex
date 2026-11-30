@@ -25,9 +25,10 @@ rgeomex_datasets()
 #> 5                    hrl_mx    FALSE     TRUE
 #> 6                    pua_mx    FALSE     TRUE
 #> 7                     ua_mx    FALSE     TRUE
-#> 8             iter_2020_loc    FALSE    FALSE
-#> 9           AGEB_inegi_2019     TRUE     TRUE
-#> 10          blocks_ine20_mx     TRUE     TRUE
-#> 11 blocks_ine20_mx_centroid     TRUE     TRUE
-#> 12        sectores_ine20_mx     TRUE     TRUE
+#> 8             iter_2010_loc    FALSE    FALSE
+#> 9             iter_2020_loc    FALSE    FALSE
+#> 10          AGEB_inegi_2019     TRUE     TRUE
+#> 11          blocks_ine20_mx     TRUE     TRUE
+#> 12 blocks_ine20_mx_centroid     TRUE     TRUE
+#> 13        sectores_ine20_mx     TRUE     TRUE
 ```

@@ -29,7 +29,7 @@ rgeomex_load(dataset, cve_edo = NULL)
 
 ## Value
 
-a sf object (a data.frame for `"iter_2020_loc"`).
+a sf object (a data.frame for `"iter_2010_loc"` and `"iter_2020_loc"`).
 
 ## Author
 

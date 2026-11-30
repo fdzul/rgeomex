@@ -50,6 +50,8 @@
   : find_most_similar_string
 - [`hrl_mx`](https://fdzul.github.io/rgeomex/reference/hrl_mx.md) :
   hrl_mx
+- [`iter_2010_loc`](https://fdzul.github.io/rgeomex/reference/iter_2010_loc.md)
+  : Iter 2010
 - [`iter_2020_loc`](https://fdzul.github.io/rgeomex/reference/iter_2020_loc.md)
   : Iter 2020
 - [`loc_inegi19_mx`](https://fdzul.github.io/rgeomex/reference/loc_inegi19_mx.md)

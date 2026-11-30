@@ -50,6 +50,7 @@ Los nombres de las versiones anteriores siguen funcionando (por ejemplo
 | `blocks_ine20_mx_centroid` | centroides de las manzanas (por estado) | INE 2020 |
 | `sectores_ine20_mx` | secciones electorales (por estado) | INE 2020 |
 | `hrl_mx`, `pua_mx`, `ua_mx` | otros límites urbanos | INEGI |
+| `iter_2010_loc` | población de las localidades (tabla) | INEGI 2010 |
 | `iter_2020_loc` | población de las localidades (tabla) | INEGI 2020 |
 
 ## Ejemplo

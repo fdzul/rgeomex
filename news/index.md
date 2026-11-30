@@ -1,5 +1,11 @@
 # Changelog
 
+## rgeomex (development version)
+
+- New dataset `iter_2010_loc`: the localities of the ITER 2010 (INEGI)
+  with the same columns as `iter_2020_loc` (coordinates in decimal
+  degrees).
+
 ## rgeomex 0.2.0
 
 - The datasets are no longer shipped in the package (they made it more
