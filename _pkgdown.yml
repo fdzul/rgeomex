@@ -1,4 +1,21 @@
 url: https://fdzul.github.io/rgeomex/
 template:
   bootstrap: 5
-
+  light-switch: true
+navbar:
+  structure:
+    left: [intro, reference, articles, news]
+    right: [search, github, python, rproject, lightswitch]
+  components:
+    github:
+      icon: fab fa-github fa-lg
+      href: https://github.com/fdzul/rgeomex
+      aria-label: GitHub
+    python:
+      icon: fab fa-python fa-lg
+      href: https://fdzul.github.io/rgeomex-py/
+      aria-label: Python version
+    rproject:
+      icon: fab fa-r-project fa-lg
+      href: https://fdzul.r-universe.dev/rgeomex
+      aria-label: R-universe
