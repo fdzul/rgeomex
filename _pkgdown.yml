@@ -19,3 +19,11 @@ navbar:
       icon: fab fa-r-project fa-lg
       href: https://fdzul.r-universe.dev/rgeomex
       aria-label: R-universe
+home:
+  links:
+  - text: Python package
+    href: https://fdzul.github.io/rgeomex-py/
+  - text: dengueverse
+    href: https://fdzul.github.io/dengueverse/
+  - text: R-universe
+    href: https://fdzul.r-universe.dev/rgeomex
